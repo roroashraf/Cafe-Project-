@@ -16,7 +16,7 @@ export default function Footer() {
           target="_blank"
           className="flex items-center gap-2 hover:opacity-70"
         >
-          <Phone className="w-6 h-6" />
+        
           WhatsApp
         </a>
       </div>

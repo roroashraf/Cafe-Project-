@@ -1,3 +1,6 @@
+import { Phone } from "lucide-react";
+import { Instagram } from "lucide-react";
+
 export default function LocationSection() {
   return (
     <section id="location" className="py-20 px-10 bg-[#4a0000] text-[#faf8f6]">
@@ -7,7 +10,22 @@ export default function LocationSection() {
         <p className="text-lg">
           📌 <strong>19 شارع ميرت باشا، الإسماعيلية، قسم قصر النيل، محافظة القاهرة‬ 4272110</strong>
         </p>
-      
+      <a
+          href="https://wa.me/201013414217" // replace with your WhatsApp number (country code + number)
+          target="_blank"
+          className="flex items-center justify-center gap-2 text-white hover:opacity-70"
+        >
+          <Phone className="w-6 h-6" />
+          01013414217
+
+        </a>
+        <a href="https://www.instagram.com/eugeniecafe?igsh=MWcwMmhmb3dweGEzbw==&utm_source=qr"
+         target="_blank"
+         className="flex items-center justify-center gap-2 text-white hover:opacity-70">
+           <Instagram className="w-6 h-6" />
+           Instagram
+        </a>
+
       </div>
 
      <div className="mt-10 flex justify-center">
